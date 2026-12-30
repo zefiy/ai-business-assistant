@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Business Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #1e293b;
+      padding: 35px;
+      border-radius: 18px;
+    }
+    input {
+      padding: 14px;
+      width: 75%;
+      border-radius: 8px;
+      border: none;
+      margin-top: 20px;
+    }
+    button {
+      padding: 14px 20px;
+      background: #6366f1;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #answer {
+      margin-top: 25px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Business Assistant</h1>
+    <p>Your simple assistant for everyday business questions.</p>
+    <input id="question" placeholder="Ask a business question...">
+    <button onclick="askQuestion()">Ask</button>
+    <div id="answer"></div>
+  </div>
+
+  <script>
+    function askQuestion() {
+      const question = document.getElementById("question").value;
+      const answer = document.getElementById("answer");
+
+      if (!question.trim()) {
+        answer.textContent = "Please enter a question.";
+        return;
+      }
+
+      answer.textContent =
+        "Thanks for your question! This starter demo is not connected to an AI service yet. An AI integration is planned for a future version.";
+    }
+  </script>
+</body>
+</html>
